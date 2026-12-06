@@ -1,0 +1,27 @@
+{
+  "A_leave_term_out": {
+    "n_terms": 60,
+    "old_code_returns_results": 0.0,
+    "rag_returns_results": 0.9833333333333333,
+    "domain_agreement@10_rag": 0.372,
+    "domain_agreement@10_random_pick": 0.142,
+    "coverage_counts": {
+      "corrected": 35,
+      "related": 17,
+      "closest": 7,
+      "none": 1
+    }
+  },
+  "B_typos_and_acronyms": {
+    "acronym": {
+      "n": 54,
+      "returns_results": 0.981,
+      "mean_overlap@10_with_clean_query": 0.904
+    },
+    "typo": {
+      "n": 144,
+      "returns_results": 1.0,
+      "mean_overlap@10_with_clean_query": 0.912
+    }
+  }
+}

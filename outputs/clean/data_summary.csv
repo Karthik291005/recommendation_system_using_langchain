@@ -1,0 +1,12 @@
+,value
+duplicate_paper_ids_merged,34.0
+duplicate_author_ids_merged,91.0
+final_papers,5812.0
+final_authors,20782.0
+final_rows,24538.0
+authors_with_>=2_papers,2374.0
+authors_with_>=3_papers,702.0
+coauthor_edges,67509.0
+median_papers_per_author,1.0
+year_min,2011.0
+year_max,2025.0

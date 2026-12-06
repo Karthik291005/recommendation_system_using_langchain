@@ -1,0 +1,259 @@
+term,domain,old_returns_results,rag_returns_results,coverage,domain_agreement@10,base_rate,experiment,kind,query,clean,returns_results,overlap@10
+untrustworthy,Cryptography,False,True,related,0.0,0.08497652582159625,A_leave_term_out,,,,,
+maneuvers,Robotics,False,True,related,0.0,0.061971830985915494,A_leave_term_out,,,,,
+temperatures,Computer Architecture,False,True,corrected,0.6,0.05117370892018779,A_leave_term_out,,,,,
+convnets,Machine Learning,False,True,corrected,0.0,0.3032863849765258,A_leave_term_out,,,,,
+instrumentation,Operating Systems,False,True,corrected,0.5,0.14366197183098592,A_leave_term_out,,,,,
+geometrically,Computer Graphics,False,True,corrected,1.0,0.059154929577464786,A_leave_term_out,,,,,
+laparoscopy,Robotics,False,True,corrected,1.0,0.061971830985915494,A_leave_term_out,,,,,
+microkernel,Operating Systems,False,True,related,1.0,0.14366197183098592,A_leave_term_out,,,,,
+workarounds,Operating Systems,False,True,closest,0.1,0.14366197183098592,A_leave_term_out,,,,,
+assigns,Distributed Systems,False,True,corrected,1.0,0.11408450704225352,A_leave_term_out,,,,,
+ultrareliable,Computer Networks,False,True,corrected,1.0,0.16948356807511736,A_leave_term_out,,,,,
+megasoftware,Human Computer Interaction,False,True,related,0.0,0.06431924882629109,A_leave_term_out,,,,,
+communicative,Artificial Intelligence,False,True,corrected,0.2,0.21032863849765257,A_leave_term_out,,,,,
+evidenced,Machine Learning,False,True,corrected,0.1,0.3032863849765258,A_leave_term_out,,,,,
+webpage,Information Retrieval,False,True,corrected,1.0,0.1460093896713615,A_leave_term_out,,,,,
+verifier,Cryptography,False,True,corrected,0.0,0.08497652582159625,A_leave_term_out,,,,,
+normative,Artificial Intelligence,False,True,related,0.1,0.21032863849765257,A_leave_term_out,,,,,
+excluded,Natural Language Processing,False,True,corrected,0.4,0.14647887323943662,A_leave_term_out,,,,,
+misbehaving,Operating Systems,False,True,related,0.1,0.14366197183098592,A_leave_term_out,,,,,
+turnaround,Operating Systems,False,True,closest,0.0,0.14366197183098592,A_leave_term_out,,,,,
+interception,Cybersecurity,False,True,corrected,0.5,0.1516431924882629,A_leave_term_out,,,,,
+hazardous,Robotics,False,True,corrected,0.0,0.061971830985915494,A_leave_term_out,,,,,
+pytorch,Computer Vision,False,True,closest,0.0,0.08873239436619719,A_leave_term_out,,,,,
+oxidation,Machine Learning,False,True,related,1.0,0.3032863849765258,A_leave_term_out,,,,,
+painting,Computer Graphics,False,True,corrected,0.0,0.059154929577464786,A_leave_term_out,,,,,
+advertisers,Information Retrieval,False,True,related,1.0,0.1460093896713615,A_leave_term_out,,,,,
+openflow,Computer Networks,False,True,related,0.1,0.16948356807511736,A_leave_term_out,,,,,
+aggregative,Distributed Systems,False,True,corrected,0.0,0.11408450704225352,A_leave_term_out,,,,,
+monocular,Computer Vision,False,True,related,0.9,0.08873239436619719,A_leave_term_out,,,,,
+alcohol,Artificial Intelligence,False,True,closest,0.1,0.21032863849765257,A_leave_term_out,,,,,
+freertos,Operating Systems,False,False,none,0.0,0.14366197183098592,A_leave_term_out,,,,,
+inertia,Robotics,False,True,corrected,0.6,0.061971830985915494,A_leave_term_out,,,,,
+miniature,Robotics,False,True,related,1.0,0.061971830985915494,A_leave_term_out,,,,,
+rdbmss,Database Systems,False,True,corrected,1.0,0.06244131455399061,A_leave_term_out,,,,,
+fixations,Computer Vision,False,True,corrected,0.0,0.08873239436619719,A_leave_term_out,,,,,
+cancellation,Computer Networks,False,True,related,0.0,0.16948356807511736,A_leave_term_out,,,,,
+weakly,Machine Learning,False,True,corrected,0.0,0.3032863849765258,A_leave_term_out,,,,,
+rotational,Computer Graphics,False,True,corrected,0.0,0.059154929577464786,A_leave_term_out,,,,,
+annotator,Natural Language Processing,False,True,corrected,0.3,0.14647887323943662,A_leave_term_out,,,,,
+clinician,Artificial Intelligence,False,True,corrected,0.8,0.21032863849765257,A_leave_term_out,,,,,
+breathing,Computer Networks,False,True,corrected,0.1,0.16948356807511736,A_leave_term_out,,,,,
+overload,Information Retrieval,False,True,corrected,0.2,0.1460093896713615,A_leave_term_out,,,,,
+grants,Operating Systems,False,True,closest,0.1,0.14366197183098592,A_leave_term_out,,,,,
+postprocessing,Computer Vision,False,True,corrected,1.0,0.08873239436619719,A_leave_term_out,,,,,
+election,Natural Language Processing,False,True,corrected,0.2,0.14647887323943662,A_leave_term_out,,,,,
+collider,Distributed Systems,False,True,related,0.0,0.11408450704225352,A_leave_term_out,,,,,
+municipal,Computer Networks,False,True,related,0.3,0.16948356807511736,A_leave_term_out,,,,,
+condensed,Machine Learning,False,True,closest,0.3,0.3032863849765258,A_leave_term_out,,,,,
+docking,Machine Learning,False,True,corrected,0.0,0.3032863849765258,A_leave_term_out,,,,,
+spacecraft,Operating Systems,False,True,related,0.1,0.14366197183098592,A_leave_term_out,,,,,
+refactoring,Software Engineering,False,True,related,1.0,0.07981220657276995,A_leave_term_out,,,,,
+grasps,Robotics,False,True,corrected,0.8,0.061971830985915494,A_leave_term_out,,,,,
+discov,Data Mining,False,True,corrected,0.0,0.07183098591549296,A_leave_term_out,,,,,
+nonverbal,Human Computer Interaction,False,True,related,0.1,0.06431924882629109,A_leave_term_out,,,,,
+photon,Cryptography,False,True,corrected,0.0,0.08497652582159625,A_leave_term_out,,,,,
+discriminate,Machine Learning,False,True,corrected,0.6,0.3032863849765258,A_leave_term_out,,,,,
+elastomeric,Robotics,False,True,corrected,1.0,0.061971830985915494,A_leave_term_out,,,,,
+assertions,Machine Learning,False,True,corrected,0.0,0.3032863849765258,A_leave_term_out,,,,,
+adjunct,Information Retrieval,False,True,closest,0.2,0.1460093896713615,A_leave_term_out,,,,,
+scheduled,Operating Systems,False,True,corrected,0.9,0.14366197183098592,A_leave_term_out,,,,,
+,,,,corrected,,,B,typo,microkerrnel,microkernel,True,1.0
+,,,,corrected,,,B,typo,direcctly,directly,True,1.0
+,,,,corrected,,,B,typo,poortfolio,portfolio,True,1.0
+,,,,corrected,,,B,typo,chtbot,chatbot,True,1.0
+,,,,corrected,,,B,typo,transsformed,transformed,True,1.0
+,,,,corrected,,,B,typo,comromises,compromises,True,1.0
+,,,,corrected,,,B,typo,organiational,organisational,True,0.6
+,,,,corrected,,,B,typo,beadth,breadth,True,1.0
+,,,,corrected,,,B,typo,subtations,substations,True,1.0
+,,,,corrected,,,B,typo,forgeting,forgetting,True,1.0
+,,,,corrected,,,B,typo,commennts,comments,True,1.0
+,,,,corrected,,,B,typo,recluiting,recruiting,True,1.0
+,,,,corrected,,,B,typo,pso-bpsed,pso-based,True,1.0
+,,,,corrected,,,B,typo,crtainty,certainty,True,1.0
+,,,,corrected,,,B,typo,high-compplexity,high-complexity,True,1.0
+,,,,corrected,,,B,typo,compllete,complete,True,1.0
+,,,,corrected,,,B,typo,uniorm,uniform,True,1.0
+,,,,corrected,,,B,typo,raial,radial,True,1.0
+,,,,corrected,,,B,typo,briptle,brittle,True,1.0
+,,,,corrected,,,B,typo,virtualizatino,virtualization,True,1.0
+,,,,corrected,,,B,typo,crystl,crystal,True,1.0
+,,,,corrected,,,B,typo,gaetner,gartner,True,1.0
+,,,,corrected,,,B,typo,cuched,cached,True,1.0
+,,,,corrected,,,B,typo,yqelds,yields,True,1.0
+,,,,corrected,,,B,typo,postopreative,postoperative,True,1.0
+,,,,corrected,,,B,typo,benefiitng,benefiting,True,1.0
+,,,,corrected,,,B,typo,full-systum,full-system,True,1.0
+,,,,corrected,,,B,typo,baryecntric,barycentric,True,1.0
+,,,,corrected,,,B,typo,usaages,usages,True,1.0
+,,,,corrected,,,B,typo,decrpytion,decryption,True,1.0
+,,,,corrected,,,B,typo,key-vaalue,key-value,True,1.0
+,,,,corrected,,,B,typo,publictions,publications,True,1.0
+,,,,corrected,,,B,typo,dptermine,determine,True,1.0
+,,,,corrected,,,B,typo,troajns,trojans,True,1.0
+,,,,corrected,,,B,typo,countloss,countless,True,1.0
+,,,,corrected,,,B,typo,wearablls,wearables,True,1.0
+,,,,corrected,,,B,typo,mlaicious,malicious,True,1.0
+,,,,corrected,,,B,typo,vairations,variations,True,1.0
+,,,,corrected,,,B,typo,entailmetn,entailment,True,1.0
+,,,,corrected,,,B,typo,considreation,consideration,True,1.0
+,,,,corrected,,,B,typo,webpges,webpages,True,1.0
+,,,,corrected,,,B,typo,evaluatozs,evaluators,True,1.0
+,,,,corrected,,,B,typo,pnacea,panacea,True,1.0
+,,,,corrected,,,B,typo,conclusoins,conclusions,True,1.0
+,,,,corrected,,,B,typo,undergoign,undergoing,True,0.0
+,,,,corrected,,,B,typo,callcng,calling,True,1.0
+,,,,corrected,,,B,typo,vieweer,viewer,True,0.0
+,,,,corrected,,,B,typo,broaer,broader,True,1.0
+,,,,corrected,,,B,typo,fedreation,federation,True,1.0
+,,,,corrected,,,B,typo,strtups,startups,True,1.0
+,,,,corrected,,,B,typo,tooolkit,toolkit,True,1.0
+,,,,corrected,,,B,typo,reachign,reaching,True,0.0
+,,,,corrected,,,B,typo,mathef,mathbf,True,0.0
+,,,,corrected,,,B,typo,sdn-bsaed,sdn-based,True,1.0
+,,,,corrected,,,B,typo,rtransmissions,retransmissions,True,1.0
+,,,,corrected,,,B,typo,oeprate,operate,True,1.0
+,,,,corrected,,,B,typo,linera,linear,True,0.0
+,,,,corrected,,,B,typo,hypegraph,hypergraph,True,1.0
+,,,,corrected,,,B,typo,enligthening,enlightening,True,1.0
+,,,,corrected,,,B,typo,holloens,hololens,True,1.0
+,,,,corrected,,,B,typo,cognitrvely,cognitively,True,1.0
+,,,,corrected,,,B,typo,wireelss,wireless,True,1.0
+,,,,corrected,,,B,typo,lonkages,linkages,True,1.0
+,,,,corrected,,,B,typo,text-baesd,text-based,True,1.0
+,,,,corrected,,,B,typo,stakeholdres,stakeholders,True,1.0
+,,,,corrected,,,B,typo,near-optial,near-optimal,True,1.0
+,,,,corrected,,,B,typo,resits,resist,True,1.0
+,,,,corrected,,,B,typo,jduged,judged,True,1.0
+,,,,corrected,,,B,typo,chmeicals,chemicals,True,1.0
+,,,,corrected,,,B,typo,coupe,couple,True,1.0
+,,,,corrected,,,B,typo,suppler,supplier,True,1.0
+,,,,corrected,,,B,typo,pseudorrandom,pseudorandom,True,1.0
+,,,,corrected,,,B,typo,eaesdroppers,eavesdroppers,True,1.0
+,,,,corrected,,,B,typo,dislose,disclose,True,1.0
+,,,,corrected,,,B,typo,sppacing,spacing,True,1.0
+,,,,corrected,,,B,typo,qualiied,qualified,True,1.0
+,,,,corrected,,,B,typo,attractr,attractor,True,0.0
+,,,,corrected,,,B,typo,cleater,clearer,True,1.0
+,,,,corrected,,,B,typo,utiliites,utilities,True,1.0
+,,,,corrected,,,B,typo,whistlos,whistles,True,1.0
+,,,,corrected,,,B,typo,matchees,matches,True,0.0
+,,,,corrected,,,B,typo,mundaen,mundane,True,1.0
+,,,,corrected,,,B,typo,statee-of-the-art,state-of-the-art,True,1.0
+,,,,corrected,,,B,typo,rewwards,rewards,True,1.0
+,,,,corrected,,,B,typo,ceentered,centered,True,1.0
+,,,,corrected,,,B,typo,compresscng,compressing,True,0.0
+,,,,corrected,,,B,typo,inseccurity,insecurity,True,1.0
+,,,,corrected,,,B,typo,sevrice-oriented,service-oriented,True,1.0
+,,,,corrected,,,B,typo,cardinalitizs,cardinalities,True,1.0
+,,,,corrected,,,B,typo,biulding,building,True,1.0
+,,,,corrected,,,B,typo,repreesnting,representing,True,1.0
+,,,,corrected,,,B,typo,iot-absed,iot-based,True,1.0
+,,,,corrected,,,B,typo,phootographs,photographs,True,1.0
+,,,,corrected,,,B,typo,neurophysiologicla,neurophysiological,True,1.0
+,,,,corrected,,,B,typo,antaomy,anatomy,True,1.0
+,,,,corrected,,,B,typo,scale-invariaant,scale-invariant,True,1.0
+,,,,corrected,,,B,typo,observanle,observable,True,1.0
+,,,,corrected,,,B,typo,elabkrates,elaborates,True,1.0
+,,,,corrected,,,B,typo,caunter,counter,True,1.0
+,,,,corrected,,,B,typo,spraaying,spraying,True,1.0
+,,,,corrected,,,B,typo,brightnes,brightness,True,0.0
+,,,,corrected,,,B,typo,framewoqks,frameworks,True,1.0
+,,,,corrected,,,B,typo,jointqy,jointly,True,0.5
+,,,,corrected,,,B,typo,d-facto,de-facto,True,1.0
+,,,,corrected,,,B,typo,hydrcarbon,hydrocarbon,True,1.0
+,,,,corrected,,,B,typo,piactical,practical,True,1.0
+,,,,corrected,,,B,typo,pelnty,plenty,True,1.0
+,,,,corrected,,,B,typo,stateo-f-art,state-of-art,True,1.0
+,,,,corrected,,,B,typo,co-occumrence,co-occurrence,True,1.0
+,,,,corrected,,,B,typo,ediitorial,editorial,True,1.0
+,,,,corrected,,,B,typo,preise,premise,True,1.0
+,,,,corrected,,,B,typo,undeerstood,understood,True,1.0
+,,,,corrected,,,B,typo,inaermediary,intermediary,True,1.0
+,,,,corrected,,,B,typo,delinete,delineate,True,1.0
+,,,,corrected,,,B,typo,receivecs,receivers,True,0.1
+,,,,corrected,,,B,typo,undobtedly,undoubtedly,True,1.0
+,,,,corrected,,,B,typo,internet-onnected,internet-connected,True,1.0
+,,,,corrected,,,B,typo,prosthess,prostheses,True,1.0
+,,,,corrected,,,B,typo,omittted,omitted,True,1.0
+,,,,corrected,,,B,typo,percetpion,perception,True,1.0
+,,,,corrected,,,B,typo,garnularity,granularity,True,1.0
+,,,,corrected,,,B,typo,driector,director,True,1.0
+,,,,corrected,,,B,typo,collegues,colleagues,True,1.0
+,,,,corrected,,,B,typo,encuoraged,encouraged,True,1.0
+,,,,corrected,,,B,typo,disadqantages,disadvantages,True,1.0
+,,,,corrected,,,B,typo,groener,greener,True,1.0
+,,,,corrected,,,B,typo,growesr,growers,True,0.2
+,,,,corrected,,,B,typo,adverzisers,advertisers,True,1.0
+,,,,corrected,,,B,typo,sboothed,smoothed,True,1.0
+,,,,corrected,,,B,typo,evironments,environments,True,1.0
+,,,,corrected,,,B,typo,inducse,induces,True,0.0
+,,,,corrected,,,B,typo,intuittion,intuition,True,1.0
+,,,,corrected,,,B,typo,acccounted,accounted,True,1.0
+,,,,corrected,,,B,typo,devvice-free,device-free,True,1.0
+,,,,corrected,,,B,typo,public-keey,public-key,True,1.0
+,,,,corrected,,,B,typo,trajectorwes,trajectories,True,1.0
+,,,,corrected,,,B,typo,oustource,outsource,True,1.0
+,,,,corrected,,,B,typo,visoinary,visionary,True,1.0
+,,,,corrected,,,B,typo,memorise,memories,True,1.0
+,,,,corrected,,,B,typo,curvbture,curvature,True,1.0
+,,,,corrected,,,B,typo,swizerland,switzerland,True,1.0
+,,,,corrected,,,B,typo,bntcoin,bitcoin,True,1.0
+,,,,corrected,,,B,typo,rihts,rights,True,1.0
+,,,,corrected,,,B,typo,vaaluable,valuable,True,1.0
+,,,,corrected,,,B,acronym,ml,machine learning,True,1.0
+,,,,corrected,,,B,acronym,dl,deep learning,True,1.0
+,,,,,,,B,acronym,ai,artificial intelligence,False,0.0
+,,,,corrected,,,B,acronym,nlp,natural language processing,True,0.6
+,,,,corrected,,,B,acronym,cv,computer vision,True,1.0
+,,,,corrected,,,B,acronym,hci,human computer interaction,True,1.0
+,,,,corrected,,,B,acronym,iot,internet of things,True,0.8
+,,,,corrected,,,B,acronym,rl,reinforcement learning,True,1.0
+,,,,corrected,,,B,acronym,gnns,graph neural networks,True,1.0
+,,,,corrected,,,B,acronym,cnns,convolutional neural networks,True,1.0
+,,,,corrected,,,B,acronym,rnn,recurrent neural networks,True,0.9
+,,,,corrected,,,B,acronym,lstm,long short term memory recurrent neural networks,True,0.8
+,,,,corrected,,,B,acronym,gans,generative adversarial networks,True,0.9
+,,,,corrected,,,B,acronym,llms,large language models,True,1.0
+,,,,corrected,,,B,acronym,nn,neural networks,True,1.0
+,,,,corrected,,,B,acronym,ir,information retrieval,True,1.0
+,,,,corrected,,,B,acronym,se,software engineering,True,1.0
+,,,,corrected,,,B,acronym,sdn,software defined networking,True,0.8
+,,,,corrected,,,B,acronym,vr,virtual reality,True,1.0
+,,,,corrected,,,B,acronym,ar,augmented reality,True,1.0
+,,,,corrected,,,B,acronym,xr,virtual reality augmented reality,True,1.0
+,,,,corrected,,,B,acronym,fl,federated learning,True,1.0
+,,,,corrected,,,B,acronym,kg,knowledge graph,True,1.0
+,,,,corrected,,,B,acronym,ocr,optical character recognition,True,1.0
+,,,,corrected,,,B,acronym,asr,automatic speech recognition,True,1.0
+,,,,corrected,,,B,acronym,uavs,unmanned aerial vehicles drones,True,0.9
+,,,,corrected,,,B,acronym,wsn,wireless sensor networks,True,1.0
+,,,,corrected,,,B,acronym,cps,cyber physical systems,True,0.5
+,,,,corrected,,,B,acronym,ids,intrusion detection,True,1.0
+,,,,corrected,,,B,acronym,ddos,denial of service attack,True,0.7
+,,,,corrected,,,B,acronym,pqc,post quantum cryptography,True,1.0
+,,,,corrected,,,B,acronym,zkp,zero knowledge proofs,True,1.0
+,,,,corrected,,,B,acronym,dbms,database management,True,0.7
+,,,,corrected,,,B,acronym,rdbms,relational database,True,0.9
+,,,,corrected,,,B,acronym,nosql,non relational database,True,0.8
+,,,,corrected,,,B,acronym,devops,software engineering continuous integration,True,1.0
+,,,,corrected,,,B,acronym,mlops,machine learning deployment software engineering,True,1.0
+,,,,corrected,,,B,acronym,cicd,continuous integration,True,1.0
+,,,,corrected,,,B,acronym,mec,mobile edge computing,True,1.0
+,,,,corrected,,,B,acronym,nfc,near field communication wireless,True,1.0
+,,,,corrected,,,B,acronym,rfid,radio frequency identification,True,0.8
+,,,,corrected,,,B,acronym,gpu,parallel computing graphics processing,True,0.8
+,,,,corrected,,,B,acronym,hpc,high performance computing parallel,True,1.0
+,,,,corrected,,,B,acronym,qml,quantum machine learning,True,1.0
+,,,,corrected,,,B,acronym,bci,brain computer interface,True,0.9
+,,,,corrected,,,B,acronym,ehr,electronic health records,True,1.0
+,,,,corrected,,,B,acronym,gis,geographic information systems,True,1.0
+,,,,corrected,,,B,acronym,slam,simultaneous localization and mapping robotics,True,0.9
+,,,,corrected,,,B,acronym,ros,robot operating system robotics,True,0.8
+,,,,corrected,,,B,acronym,pki,public key infrastructure cryptography,True,1.0
+,,,,corrected,,,B,acronym,bert,transformer language model,True,0.7
+,,,,corrected,,,B,acronym,gpt,transformer language model generative,True,0.9
+,,,,corrected,,,B,acronym,chatgpt,large language models conversational,True,0.9
+,,,,corrected,,,B,acronym,rag,retrieval augmented generation language models,True,0.8

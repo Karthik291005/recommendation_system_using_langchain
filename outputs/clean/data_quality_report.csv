@@ -1,0 +1,7 @@
+step,rows,papers,researchers
+raw,24834,5888,20985
+after_validation,24833,5887,20985
+after_dropping_repository_records,24674,5846,20873
+after_paper_deduplication,24538,5812,20873
+after_author_merging,24538,5812,20782
+after_keyword_cleaning,24538,5812,20782

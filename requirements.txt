@@ -1,0 +1,18 @@
+# core
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+networkx>=3.0
+joblib>=1.3
+# LangChain 1.x
+langchain>=1.0
+langchain-core>=1.0
+# chat model provider (pick one or more; only needed for --llm explanations)
+langchain-anthropic
+# langchain-openai
+# optional
+streamlit>=1.30                 # demo UI
+# langchain-huggingface         # embedding_backend="huggingface" (e.g. allenai-specter)
+# sentence-transformers
+pytest                          # tests
